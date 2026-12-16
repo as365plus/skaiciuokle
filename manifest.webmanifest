@@ -1,7 +1,7 @@
 {
-  "name": "AS365 N3 Performance",
-  "short_name": "AS365 N3",
-  "description": "AS365 N3 hover, takeoff, wind and OEI climb weight calculator",
+  "name": "AS365 N3+ Performance",
+  "short_name": "AS365 N3+",
+  "description": "AS365 N3+ hover, takeoff, wind and OEI climb weight calculator",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
