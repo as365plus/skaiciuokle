@@ -1,0 +1,11 @@
+{
+  "name": "AS365 N3 Performance",
+  "short_name": "AS365 N3",
+  "description": "AS365 N3 hover, takeoff, wind and OEI climb weight calculator",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10171d",
+  "theme_color": "#0b6e8a"
+}
