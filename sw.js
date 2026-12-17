@@ -1,6 +1,6 @@
 // Service worker: lets the calculator work offline.
 // Change CACHE (v1 -> v2 ...) every time you update index.html.
-const CACHE = "as365-calc-v6";
+const CACHE = "as365-calc-v9";
 const FILES = ["./", "./index.html", "./manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
